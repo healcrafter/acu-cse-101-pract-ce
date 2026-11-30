@@ -19,7 +19,7 @@ class Time:
 # Return a new Time object with the given hour, minute, and second.
 # Example: make_time(1, 2, 3) returns a Time with those three attributes.
 def make_time(hour, minute, second):
-    pass
+    return Time(hour, minute, second)
 
 
 # 2. Pure Functions: Convert Time to Seconds
