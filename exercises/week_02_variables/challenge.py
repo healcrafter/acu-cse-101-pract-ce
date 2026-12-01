@@ -13,7 +13,12 @@
 # ------------------------------------------------------------------------------
 # TODO: Write your code for Challenge 1 below:
 
+price = 20
+quantity = 3
 
+total_cost = price * quantity
+
+print("Total cost:", total_cost)
 # ------------------------------------------------------------------------------
 # Challenge 2: Minutes to Seconds
 # A break lasts 5 minutes. Each minute has 60 seconds.
@@ -21,10 +26,19 @@
 # ------------------------------------------------------------------------------
 # TODO: Write your code for Challenge 2 below:
 
+minutes = 5
+seconds_per_minute = 60
 
+seconds = minutes * seconds_per_minute
+
+print("Seconds:", seconds)
 # ------------------------------------------------------------------------------
 # Challenge 3: Simple Greeting
 # Store "Ada" in a name variable.
 # Use the variable to print "Hello, Ada!".
 # ------------------------------------------------------------------------------
 # TODO: Write your code for Challenge 3 below:
+
+name = "Ada"
+
+print("Hello, " + name + "!")
